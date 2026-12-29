@@ -250,7 +250,7 @@ button,input,textarea{font:inherit;color:inherit}
 .hero__row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 64px;align-items:end;margin-top:clamp(28px,3vw,44px)}
 .hero__row p{max-width:58ch;color:var(--mute-dark)}
 .hero__cta{display:flex;flex-wrap:wrap;gap:12px}
-.rail{display:flex;gap:clamp(14px,1.8vw,28px);margin-top:clamp(40px,5vw,72px);padding:6px var(--gutter) 12px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--gutter);scrollbar-width:none}
+.rail{display:flex;gap:clamp(14px,1.8vw,28px);margin-top:clamp(40px,5vw,72px);--edge:max(var(--gutter),calc((100% - 1440px)/2 + var(--gutter)));padding:6px var(--edge) 12px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--edge);scrollbar-width:none}
 .rail::-webkit-scrollbar{display:none}
 .rail li{flex:0 0 clamp(270px,40vw,620px);scroll-snap-align:start;animation:arrive 1.1s var(--ease) backwards;animation-delay:calc(var(--i)*90ms)}
 .rail a{display:block;text-decoration:none}
