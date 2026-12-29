@@ -1,7 +1,11 @@
 # Portfolio
 
-Source for the portfolio of Laxmi Maurya, Full Stack Web Developer.
+The portfolio of Laxmi Maurya, Full Stack Web Developer in Lucknow, India.
 
-One self-contained `index.html`: semantic HTML, modern CSS and vanilla JavaScript, with no framework or build step. Fonts and screenshots are embedded.
+**Live site:** https://laxmi-1828.github.io/portfolio/
 
-To enable the resume button, add `resume.pdf` next to `index.html`.
+Semantic HTML, modern CSS and vanilla JavaScript, with no framework or build step. GitHub Pages serves the `main` branch from the root folder.
+
+- `index.html`: page, styles and scripts
+- `assets/`: font, social card and project screenshots
+- `sitemap.xml`: sitemap for search engines
